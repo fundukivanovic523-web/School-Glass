@@ -1,5 +1,4 @@
 
-<?xml version="1.0" encoding="utf-8"?>
 <LinearLayout
     xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
@@ -21,7 +20,7 @@
         android:id="@+id/date"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Понедельник, 22 декабря"
+        android:text="Понедельник"
         android:textColor="#BFFFFFFF"
         android:textSize="12sp"/>
 
@@ -36,7 +35,7 @@
         android:id="@+id/lesson"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Математика · Урок 1"
+        android:text="Математика"
         android:textColor="#FFFFFF"
         android:textSize="15sp"
         android:textStyle="bold"/>
@@ -50,4 +49,3 @@
         android:textSize="12sp"/>
 
 </LinearLayout>
-
